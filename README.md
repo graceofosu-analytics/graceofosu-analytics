@@ -22,7 +22,19 @@ Hi, I'm Grace Ofosu 👋
 
 📂 Learning Journey
 
-I will be documenting my progress here as I learn step-by-step.
+I will be documenting my progress here weekly as I learn:
+
+- Week 1: Getting started with Data Analytics
+- Week 2: Excel Basics (coming soon)
+- Week 3: SQL Basics (coming soon)
+
+---
+
+💡 Interests
+
+- Data Analytics
+- Business Intelligence
+- Technology & Innovation
 
 ---
 
